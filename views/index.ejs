@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinterest Clone</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero i {
+      font-size: 60px;
+      color: #e60023;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin: 15px 0 10px;
+      color: #333;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      border-radius: 25px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .btn-login {
+      background: #e60023;
+    }
+
+    .btn-register {
+      background: #111;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+
+    /* Background grid like Pinterest */
+    .background-grid {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 10px;
+      padding: 10px;
+      opacity: 0.15;
+    }
+
+    .background-grid div {
+      background: #ccc url("") center/cover no-repeat;
+      border-radius: 12px;
+      height: 200px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Background Grid -->
+  <div class="background-grid">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <i class="fab fa-pinterest"></i>
+    <h1>Welcome to Pinterest Clone</h1>
+    <p>Discover, collect, and share your favorite ideas.</p>
+    <div class="buttons">
+      <a href="/users/login" class="btn btn-login">Login</a>
+      <a href="/users/register" class="btn btn-register">Register</a>
+    </div>
+  </div>
+</body>
+</html>

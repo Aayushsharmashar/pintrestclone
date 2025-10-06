@@ -1,0 +1,96 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <h2>Register</h2>
+
+  <% if (errors && errors.length > 0) { %>
+    <ul style="color:red">
+      <% errors.forEach(function(err){ %>
+        <li><%= err.msg %></li>
+      <% }) %>
+    </ul>
+  <% } %>
+
+  <form action="/users/register" method="POST">
+    <input type="email" name="email" placeholder="Email" required />
+    <input type="password" name="password" placeholder="Password" required />
+    <input type="password" name="password2" placeholder="Confirm Password" required />
+    <button type="submit">Register</button>
+  </form>
+
+  <p>Already have an account? <a href="/users/login">Login</a></p>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pinterest Sign Up</title>
+  <link rel="stylesheet" href="/stylesheets/register.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <!-- Pinterest logo -->
+      <img src="https://i.pinimg.com/originals/d3/d1/75/d3d175e560ae133f1ed5cd4ec173751a.png" 
+           alt="Pinterest logo" class="img1" />
+
+      <p class="header">Welcome to Pinterest</p>
+      <p class="sub-header">Find new ideas to try</p>
+
+      <!-- Validation Errors -->
+      <% if (errors && errors.length > 0) { %>
+        <ul style="color:red; text-align:left;">
+          <% errors.forEach(function(err){ %>
+            <li><%= err.msg %></li>
+          <% }) %>
+        </ul>
+      <% } %>
+
+      <!-- SIGNUP FORM -->
+      <form action="/users/register" method="POST">
+        <input type="text" name="name" placeholder="Full Name" class="detail" required /><br />
+        <input type="email" name="email" placeholder="Email" class="detail" required /><br />
+        <input type="password" name="password" placeholder="Password" class="detail" required /><br />
+        <input type="password" name="password2" placeholder="Confirm Password" class="detail" required />
+
+        <button type="submit" class="btn int">Continue</button>
+      </form>
+
+      <p class="or">OR</p>
+
+      <!-- Social Signups -->
+      <button class="btn fbk">
+        <i class="fab fa-facebook fa-lg"></i>
+        Continue with Facebook
+      </button><br />
+
+      <button class="btn ggl">
+        <i class="fab fa-google"></i>
+        Continue with Google
+      </button>
+
+      <footer>
+        <p>
+          By continuing, you agree to Pinterest's 
+          <a href="#">Terms of Service</a>, 
+          <a href="#">Privacy Policy</a>.
+        </p>
+        <hr />
+        <p>Already have an account? <a href="/users/login">Log in</a></p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Floating Log in Button -->
+  <div class="upbtn"><a href="/users/login">Log in</a></div>
+</body>
+</html>
+

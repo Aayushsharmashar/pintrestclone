@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f9f9f9;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar .logo i {
+  font-size: 28px;
+  color: #e60023;
+}
+
+.nav-links a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #555;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #e60023;
+}
+
+/* Profile Header */
+.profile-header {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #e60023;
+  margin-bottom: 15px;
+}
+
+.profile-header h2 {
+  margin: 10px 0 5px;
+}
+
+.profile-header p {
+  margin: 0;
+  color: #777;
+}
+
+.edit-btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: none;
+  background: #e60023;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.edit-btn:hover {
+  background: #c5051c;
+}
+
+/* Masonry grid for user pins */
+.feed {
+  column-count: 4;
+  column-gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  display: inline-block;
+  margin: 0 0 15px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  display: block;
+  border-bottom: 1px solid #ddd;
+}
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.card p {
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}

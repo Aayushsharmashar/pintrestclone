@@ -1,0 +1,348 @@
+<!-- <!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= user.name %>'s Profile</title>
+  <link rel="stylesheet" href="/stylesheets/profile.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <!-- <nav class="navbar">
+    <div class="logo">
+      <a href="/users/feed"><i class="fab fa-pinterest"></i></a>
+    </div>
+    <div class="nav-links">
+      <a href="/users/feed">Home</a>
+      <a href="/users/logout">Logout</a>
+    </div>
+  </nav> -->
+
+  <!-- Profile Header -->
+  <!-- <div class="profile-header">
+    <img src="<%= user.avatar || 'https://i.pinimg.com/564x/18/f8/c2/18f8c224f228c8f92b2189e50c0e96e0.jpg' %>" 
+         alt="Profile Picture" class="avatar" />
+    <h2><%= user.name %></h2>
+    <p><%= user.email %></p>
+    <button class="edit-btn">Edit Profile</button>
+  </div> -->
+
+  <!-- User's Pins -->
+  <!-- <div class="feed">
+    <% if (posts && posts.length > 0) { %>
+      <% posts.forEach(post => { %>
+        <div class="card">
+          <img src="<%= post.imageUrl %>" alt="pin" />
+          <p><%= post.title %></p>
+        </div>
+      <% }) %>
+    <% } else { %>
+      <p style="text-align:center; margin-top:20px;">You haven't saved any pins yet.</p>
+    <% } %>
+  </div>
+</body>
+</html> --> -->
+<!-- <!DOCTYPE html> -->
+<!-- <html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= user.name %>'s Profile</title>
+  <link rel="stylesheet" href="/stylesheets/profile.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+</head>
+<body> -->
+  <!-- Navbar -->
+  <!-- <nav class="navbar">
+    <div class="logo">
+      <a href="/users/feed"><i class="fab fa-pinterest"></i></a>
+    </div>
+    <div class="nav-links">
+      <a href="/users/feed">Home</a>
+      <a href="/users/logout">Logout</a>
+    </div>
+  </nav> -->
+
+  <!-- Profile Section -->
+  <!-- <section class="profile-header">
+    <div class="avatar-wrapper">
+      <img src="<%= user.avatar || 'https://i.pinimg.com/564x/18/f8/c2/18f8c224f228c8f92b2189e50c0e96e0.jpg' %>" 
+           alt="Profile Picture" class="avatar" />
+    </div>
+    <h2 class="username"><%= user.name %></h2>
+    <p class="user-email"><%= user.email %></p> -->
+
+    <!-- Stats -->
+    <!-- <div class="profile-stats">
+      <div>
+        <strong><%= posts ? posts.length : 0 %></strong>
+        <span>Pins</span>
+      </div>
+      <div>
+        <strong>0</strong>
+        <span>Followers</span>
+      </div>
+      <div>
+        <strong>0</strong>
+        <span>Following</span>
+      </div>
+    </div> -->
+<!-- 
+    <!-- Buttons -->
+    <!-- <div class="profile-actions">
+      <button class="edit-btn">Edit Profile</button>
+      <button class="share-btn"><i class="fas fa-share-alt"></i> Share</button>
+    </div>
+  </section> --> -->
+
+  <!-- User's Pins Grid -->
+  <!-- <section class="feed">
+    <% if (posts && posts.length > 0) { %>
+      <% posts.forEach(post => { %>
+        <div class="card">
+          <!-- Leave image empty for now -->
+          <!-- <img src="<%= post.imageUrl %>" alt="pin" /> <!-- 👉 Add image link in DB -->
+          <!-- <p><%= post.title %></p>
+        </div> -->
+      <!-- <% }) %>
+    <% } else { %>
+      <p style="text-align:center; margin-top:20px; font-size:18px;">You haven’t saved any pins yet.</p>
+    <% } %>
+  </section> -->
+<!-- </body>
+</html> --> --> --> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= user.name %>'s Profile</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1><%= user.name %>’s Profile</h1>
+    <nav>
+      <a href="/users/feed">🏠 Feed</a>
+      <a href="/users/addPost">➕ Add Post</a>
+      <a href="/users/logout">🚪 Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Your Pins</h2>
+    <div class="profile-posts">
+      <% if (posts.length > 0) { %>
+        <% posts.forEach(post => { %>
+          <div class="post-card">
+            <img src="<%= post.image %>" alt="<%= post.title %>" />
+            <h3><%= post.title %></h3>
+            <p><%= post.description %></p>
+          </div>
+        <% }) %>
+      <% } else { %>
+        <p>You haven’t added any posts yet.</p>
+      <% } %>
+    </div>
+  </main>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= user.name %>'s Profile - Pinterest Clone</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f8f9fa;
+    }
+
+    header {
+      background: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 22px;
+      margin: 0;
+      color: #e60023;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #e60023;
+    }
+
+    .profile-header {
+      text-align: center;
+      padding: 40px 20px 20px;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+    }
+
+    .profile-header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #e60023;
+      margin-bottom: 15px;
+    }
+
+    .profile-header h2 {
+      margin: 0;
+      font-size: 26px;
+      color: #222;
+    }
+
+    .profile-header p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .profile-stats {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .profile-stats span {
+      font-weight: bold;
+      color: #e60023;
+    }
+
+    .posts-grid {
+      column-count: 4;
+      column-gap: 15px;
+      padding: 20px;
+    }
+
+    .post-card {
+      background: #fff;
+      display: inline-block;
+      margin: 0 0 15px;
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+      position: relative;
+    }
+
+    .post-card:hover {
+      transform: scale(1.02);
+    }
+
+    .post-card img {
+      width: 100%;
+      display: block;
+      border-bottom: 1px solid #eee;
+    }
+
+    .post-card h3 {
+      margin: 10px;
+      font-size: 16px;
+      color: #222;
+    }
+
+    .post-card p {
+      margin: 0 10px 10px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .delete-btn {
+      display: inline-block;
+      padding: 5px 10px;
+      background: #e60023;
+      color: #fff;
+      font-size: 12px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 0 10px 12px;
+      transition: background 0.2s;
+    }
+
+    .delete-btn:hover {
+      background: #c7001a;
+    }
+
+    @media (max-width: 1200px) {
+      .posts-grid { column-count: 3; }
+    }
+
+    @media (max-width: 800px) {
+      .posts-grid { column-count: 2; }
+    }
+
+    @media (max-width: 500px) {
+      .posts-grid { column-count: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pinterest Clone</h1>
+    <nav>
+      <a href="/users/addPost">➕ Add Post</a>
+      <a href="/users/feed">🏠 Feed</a>
+      <a href="/users/logout">🚪 Logout</a>
+    </nav>
+  </header>
+
+  <!-- Profile Header -->
+  <div class="profile-header">
+    <img src="/images/default-avatar.png" alt="<%= user.name %>" />
+    <h2><%= user.name %></h2>
+    <p><%= user.email %></p>
+    <div class="profile-stats">
+      <div>Posts: <span><%= posts.length %></span></div>
+    </div>
+  </div>
+
+  <!-- User Posts Grid -->
+  <div class="posts-grid">
+    <% if (posts.length > 0) { %>
+      <% posts.forEach(post => { %>
+        <div class="post-card">
+          <img src="<%= post.image %>" alt="<%= post.title %>" />
+          <h3><%= post.title %></h3>
+          <p><%= post.description %></p>
+          <form action="/users/deletePost/<%= post._id %>" method="POST" onsubmit="return confirm('Are you sure you want to delete this post?');">
+            <button type="submit" class="delete-btn">🗑 Delete</button>
+          </form>
+        </div>
+      <% }) %>
+    <% } else { %>
+      <p style="text-align:center; margin-top:20px;">No posts yet. Add some pins!</p>
+    <% } %>
+  </div>
+</body>
+</html>

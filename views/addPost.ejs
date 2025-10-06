@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Post</title>
+  <link rel="stylesheet" href="/stylesheets/addPost.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="/users/feed"><i class="fab fa-pinterest"></i></a>
+    </div>
+    <div class="nav-links">
+      <a href="/users/feed">Home</a>
+      <a href="/users/profile">Profile</a>
+      <a href="/users/logout">Logout</a>
+    </div>
+  </nav>
+
+  <div class="form-container">
+    <h2>Add a New Pin</h2>
+
+    <% if (errors && errors.length > 0) { %>
+      <ul>
+        <% errors.forEach(error => { %>
+          <li style="color:red;"><%= error.msg %></li>
+        <% }) %>
+      </ul>
+    <% } %>
+
+<form action="/users/addPost" method="POST" enctype="multipart/form-data">
+  <label for="title">Title</label>
+  <input type="text" name="title" placeholder="Enter a title" />
+
+  <label for="description">Description</label>
+  <textarea name="description" placeholder="Enter description"></textarea>
+
+  <label for="image">Upload Image</label>
+  <input type="file" name="image" accept="image/*" required />
+
+  <button type="submit">Add Pin</button>
+</form>
+
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pinterest Login</title>
+  <link rel="stylesheet" href="/stylesheets/login.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <!-- Pinterest logo -->
+      <img src="https://i.pinimg.com/originals/d3/d1/75/d3d175e560ae133f1ed5cd4ec173751a.png" 
+           alt="Pinterest logo" class="img1" />
+
+      <p class="header">Log in to see more</p>
+
+      <!-- Flash Messages -->
+      <% if (error_msg) { %>
+        <p style="color: red;"><%= error_msg %></p>
+      <% } %>
+      <% if (success_msg) { %>
+        <p style="color: green;"><%= success_msg %></p>
+      <% } %>
+
+      <!-- LOGIN FORM -->
+      <form action="/users/login" method="POST">
+        <input type="email" name="email" placeholder="Email" class="detail" required /><br />
+        <input type="password" name="password" placeholder="Password" class="detail" required />
+
+        <div class="forgot">
+          <a href="/forgot-password">Forgot your password?</a>
+        </div>
+
+        <button type="submit" class="btn int">Log in</button>
+      </form>
+
+      <p class="or">OR</p>
+
+      <!-- Social logins -->
+      <button class="btn fbk">
+        <i class="fab fa-facebook fa-lg"></i>
+        Continue with Facebook
+      </button><br />
+
+      <button class="btn ggl">
+        <i class="fab fa-google"></i>
+        Continue with Google
+      </button>
+
+      <footer>
+        <p>
+          By continuing, you agree to Pinterest's
+          <a href="#">Terms of Service</a>, 
+          <a href="#">Privacy Policy</a>.
+        </p>
+        <hr />
+        <p>Not on Pinterest yet? <a href="/users/register">Sign up</a></p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Floating Sign up Button -->
+  <div class="upbtn"><a href="/users/register">Sign up</a></div>
+</body>
+</html>
+
